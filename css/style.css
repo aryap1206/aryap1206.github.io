@@ -1,9 +1,9 @@
 :root {
     --primaryText: #fff;
     --secondaryText: #dda115;
-    --primary: rgba(7, 53, 41, 0.8);
-    --secondary: rgba(33, 155, 82, 0.8); 
-    --buttonHover: rgba(6, 93, 19, 0.7);
+    --primary: rgba(7, 77, 42, 0.8);
+    --secondary: rgba(30, 202, 99, 0.8); 
+    --buttonHover: rgba(36, 144, 52, 0.7);
     --smallButtonHover: rgba(239, 3, 46, 0.65);
 }
 
